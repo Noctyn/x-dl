@@ -1,0 +1,12 @@
+# Downloaded videos & temp files
+*.mp4
+*.m4a
+*.ts
+*.m3u8
+downloads/
+
+# Tooling & OS
+.patchright-cli/
+node_modules/
+.DS_Store
+Thumbs.db
